@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=65"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cybershield-cac"
+version = "0.1.0"
+description = "Portable local Spark notebooks for the CyberShield project"
+readme = "README.md"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "pyspark[ml,sql]==4.3.0",
+    "pandas==2.3.3",
+    "numpy>=1.26,<3",
+    "scipy>=1.13,<2",
+    "matplotlib>=3.8,<4",
+    "seaborn>=0.13,<0.14",
+    "networkx>=3.2,<4",
+    "jupyterlab>=4,<5",
+    "ipykernel>=6,<8",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

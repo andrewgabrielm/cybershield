@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.DS_Store
+build/
+dist/
+data/raw/*
+!data/raw/.gitkeep
+data/processed/
+data/spark-warehouse/
+outputs/
+artifacts/
+spark-warehouse/
+metastore_db/
+derby.log

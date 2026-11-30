@@ -1,0 +1,2 @@
+# Install this checkout and the dependencies declared in pyproject.toml.
+-e .
